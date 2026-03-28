@@ -1,0 +1,26 @@
+{
+	"name": "crud",
+	"version": "1.0.0",
+	"main": "app.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start": "node app.js"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"dependencies": {
+		"better-sqlite3": "^12.8.0",
+		"express": "^5.2.1"
+	},
+	"devDependencies": {},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/Klausgrey/book-api.git"
+	},
+	"bugs": {
+		"url": "https://github.com/Klausgrey/book-api/issues"
+	},
+	"homepage": "https://github.com/Klausgrey/book-api#readme",
+	"description": ""
+}
